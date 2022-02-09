@@ -1,5 +1,6 @@
 # Personas
 ## Mary
 Wants to plan and order ahead.
-##Tom
+
+## Tom
 Wants to track find a good deal.
