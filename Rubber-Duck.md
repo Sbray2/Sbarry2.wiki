@@ -2,9 +2,9 @@
 
 
 
-## Primer: Integrations and REST APIs - AppGyver
+### [Primer: Integrations and REST APIs](https://docs.appgyver.com/appgyver-academy/academy-articles/primer-data-integrations-and-rest)
 
-## Google Firestore REST API integration - AppGyver
+## [[Google Firestore REST API integration](https://docs.appgyver.com/appgyver-academy/tutorials/tutorial-articles/google-firestore-rest-api-integration)]
 
 
 ## GitHub Issues Can be Agile if You Do it Right | The Zube Blog
