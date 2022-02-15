@@ -1,7 +1,7 @@
 # ThePie
 
 * [Home]( https://github.com/Sbray2/Sbarry2/wiki)
-* [App Agenda]( https://github.com/Sbray2/Sbarry2/wiki/App-Agenda)
+* [App Agenda]( https://github.com/Sbray2/Sbarry2/wiki/App-Agendas)
 * [Personas]( https://github.com/Sbray2/Sbarry2/wiki/Personas)
 * [User Types]( https://github.com/Sbray2/Sbarry2/wiki/User-Stories)
 * [User Stories]( https://github.com/Sbray2/Sbarry2/wiki/User-Types)
