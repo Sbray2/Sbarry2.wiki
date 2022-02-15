@@ -1,5 +1,6 @@
 # Questions
 ### [Tutorial: Intro to React ](https://reactjs.org/tutorial/tutorial.html#setup-option-1-write-code-in-the-browser)
+* What components are considered "pure components" in React?
 
 
 ### [Primer: Integrations and REST APIs](https://docs.appgyver.com/appgyver-academy/academy-articles/primer-data-integrations-and-rest)
