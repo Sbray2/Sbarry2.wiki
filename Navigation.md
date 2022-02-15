@@ -32,13 +32,34 @@ Our main user type is a consumer that is authenticated and is using ThePie to pl
 > * Choose one of the pizza
 > * Build Pizza
 * Wings Page
+> * Choose one flavor to add to the cart
 * Drinks Page
+> * Choose from various drinks and sizes
 * Breads Page
+> * Choose from various types of breads
 * Bogo Page
+> * View and Choose from deals and promotions
 ### Pizza Builder Page
+* Size
+* Crust
+* Toppings
+* Sauce
+* Cheese
 ### BoGo Page
+* View and Choose from deals and promotions
 ### Order Confirmation Page
+* Order Number
+* Waiting Time
 ### Order Summary Page
+* List of items in cart
+> * Name
+> * Quantity
+> * Price
+* Order Price
+* Delivery Price
+* Total Price
+* Address
+* Payment
 ### Delivery Page
 
 
