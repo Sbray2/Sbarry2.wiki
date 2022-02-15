@@ -1,6 +1,6 @@
 # User Types
 
-## ThePieNewCustomer
+## ThePieNewUser
 Any user that has not yet created an account with ThePie or is a first-time user.
 
 ## ThePieOrdered
