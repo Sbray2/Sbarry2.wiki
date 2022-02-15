@@ -21,7 +21,8 @@
 * Get his food as soon as possible.
 
 # Imran 30-year-old IT Support Specialist.
-![image](https://user-images.githubusercontent.com/98500371/153960759-6f330460-3142-43a5-9fc8-5a2590b15923.png)
+<img src="https://user-images.githubusercontent.com/98500371/153960759-6f330460-3142-43a5-9fc8-5a2590b15923.png" width= "250" height= "250"/>
+
 
 ## Bio Quote
 * "Though I may be busy, I want to get the best value out of my meal options."
