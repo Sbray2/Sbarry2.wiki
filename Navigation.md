@@ -27,7 +27,14 @@ Our main user type is a consumer that is authenticated and is using ThePie to pl
 * Enter new password
 * Confirm new password
 ### Menu Page
-** d
+*User can click different tab of menu list to go to a different page
+* Pizza Page
+> * Choose one of the pizza
+> * Build Pizza
+* Wings Page
+* Drinks Page
+* Breads Page
+* Bogo Page
 ### Pizza Builder Page
 ### BoGo Page
 ### Order Confirmation Page
