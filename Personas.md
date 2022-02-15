@@ -1,5 +1,6 @@
 # Mary 25-year-old beautician
-<img align= "left" width="250" height="250" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/563385/biz_photo/66ffaa28d0be436c96d19372848e85-beyond-beauty-salon-biz-photo-e0757dc86e2f47f99fbf564913adbc-booksy.jpeg/250/250">
+<img align= "left" width="100" height="100" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/563385/biz_photo/66ffaa28d0be436c96d19372848e85-beyond-beauty-salon-biz-photo-e0757dc86e2f47f99fbf564913adbc-booksy.jpeg/250/250">
+
 ## Bio Quote
 * " I want to plan and order ahead so that I can find a good deal and get food on time."
 ## Needs & Goals
