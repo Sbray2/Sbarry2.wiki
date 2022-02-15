@@ -1,8 +1,12 @@
 ## ThePieNewUser Pages
 Any user that has not yet created an account with ThePie or is a first-time user.
 
-### Welcome 
+### Welcome Page
 ### Sign Up 
+* Enter Username
+* Enter Email
+* Phone Number
+* Password
 ### Sign In 
 
 
