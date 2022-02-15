@@ -1,10 +1,11 @@
 # Questions
 ### [Tutorial: Intro to React ](https://reactjs.org/tutorial/tutorial.html#setup-option-1-write-code-in-the-browser)
-* What are the two types of internal storage in the Composer platform?
-* What is the main difference between the external data resources and APIs and the two internal types of storage?
 
 
 ### [Primer: Integrations and REST APIs](https://docs.appgyver.com/appgyver-academy/academy-articles/primer-data-integrations-and-rest)
+* What are the two types of internal storage in the Composer platform?
+* What is the main difference between the external data resources and APIs and the two internal types of storage?
+
 
 ### [Google Firestore REST API integration](https://docs.appgyver.com/appgyver-academy/tutorials/tutorial-articles/google-firestore-rest-api-integration)
 
