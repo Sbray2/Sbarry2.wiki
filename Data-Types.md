@@ -1,4 +1,10 @@
+## User
 * UserID
-* OrderID
-* ToppingID
-* PizzaID
+* Name
+* Phone Number
+* Address
+> * Street Number
+> * Street Name
+> * State
+> * City
+> * Zipcode
