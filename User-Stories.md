@@ -1,9 +1,7 @@
 # User Stories
 
 Our User Types for this app include:
-* NewUser
-
-* AuthenticatedUser
+* ThePieNewUser
 * ThePieOrderer
 
 
