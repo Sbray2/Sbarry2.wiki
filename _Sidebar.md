@@ -7,3 +7,4 @@
 * [User Stories]( https://github.com/Sbray2/Sbarry2/wiki/User-Stories)
 * [Navigation](https://github.com/Sbray2/Sbarry2/wiki/Navigation)
 * [Data Types](https://github.com/Sbray2/Sbarry2/wiki/Data-Types)
+* [Rubber Duck](https://github.com/Sbray2/Sbarry2/wiki/Rubber-Duck)
