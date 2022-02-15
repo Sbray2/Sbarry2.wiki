@@ -12,6 +12,7 @@
 
 
 # Tom 19-year-old College Freshman.
+<img src="https://us.123rf.com/450wm/goodstudio/goodstudio1902/goodstudio190200048/117297104-young-teenage-boy-dressed-in-casual-clothes-walking-to-school-portrait-of-pupil-university-or-colleg.jpg" width= "250" height= "250"/>
 
 ## Bio Quote
 * "I need the process to be prompt and simple."
