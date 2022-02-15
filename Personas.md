@@ -1,5 +1,5 @@
 # Mary 25-year-old beautician
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fbooksy.com%2Fen-us%2Fs%2Fhair-salon%2F26844_charlotte&psig=AOvVaw2kvBLHnqSZjes2B-DJuMaU&ust=1644969611161000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCNDxxr6zgPYCFQAAAAAdAAAAABAw" width= "250" height= "250"/>
+<img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/570045/biz_photo/313e4aac312c463fb6d9d5d4f5e854-4evercharished-biz-photo-609e24816763423794fb72a2d4743b-booksy.jpeg?size=640x427" width= "250" height= "250"/>
 
 
 
