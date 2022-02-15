@@ -23,7 +23,7 @@ Our main user type is a consumer that is authenticated and is using ThePie to pl
 ### Sign In Page
 * Username or Email
 * Password
-### Forgot Page 
+### Forgot Password Page 
 ### Menu Page
 ### Pizza Builder Page
 ### BoGo Page
