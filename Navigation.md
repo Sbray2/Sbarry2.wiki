@@ -61,7 +61,18 @@ Our main user type is a consumer that is authenticated and is using ThePie to pl
 * Address
 * Payment
 ### Delivery Page
-
+* Address Details
+> * Name
+> * Phone Number
+> * Address
+> * Zipcode
+> * City
+> * State
+* Payment Details
+> * Credit/ Debit Card Number
+> * Expiring MM/YY
+> * CCV Code
+> * Zipcode
 
 
 
