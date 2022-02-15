@@ -1,9 +1,9 @@
 ## ThePieNewUser Pages
 Any user that has not yet created an account with ThePie or is a first-time user.
 
-*** Welcome **
-*** Sign Up **
-*** Sign In **
+### Welcome 
+### Sign Up 
+### Sign In 
 
 
 ## ThePieUser Pages
