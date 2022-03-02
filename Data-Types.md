@@ -1,10 +1,15 @@
-## User
+### UserInfo
 * UserID
-* Name
+* FirstName
+* LastName
 * Phone Number
-* Address
-> * Street Number
-> * Street Name
-> * State
-> * City
-> * Zipcode
+
+## AddressInfo
+* UserID
+* Street Number
+* Street Name
+* State
+* City
+* Zipcode
+
+###  
