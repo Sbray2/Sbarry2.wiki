@@ -4,14 +4,11 @@ Markup : - [ ] An uncompleted task
 
 * As a ThePieNewUser I want to create The Pie account with my email and password so that I can sign in and use the app
 
-|Tasks | Description| 
-|-|-|
-| Active    |   sign in to my account       |
-
-- [x] Create Sign in page that accepts email and password 
-* Firebase Authentication in AppGyver * Firebase Authentication in Firebase * Google Firebase / Cloud Firestore |
-
-
+- [x] Create Sign-Up page that accepts email and password 
+- [x] Create Sign-in page that accepts email and password 
+- [x] Firebase Authentication in AppGyver 
+- [x] Firebase Authentication in Firebase 
+- [x] Google Firebase / Cloud Firestore |
 
 
 # ThePieUser
@@ -21,9 +18,7 @@ Markup : - [ ] An uncompleted task
 * As a ThePieUser I want to change my delivery address so that I can have it delivered to the correct location
 * As a ThePieUser I want to change my payment method so that I can be charged at the correct card     
   
-|Tasks | Description| 
-|-|-|
-| ThePieUser    |   sign in to my account       |
+
 
 
 
