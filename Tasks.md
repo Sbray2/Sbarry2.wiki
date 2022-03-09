@@ -14,18 +14,23 @@ Markup : - [ ] An uncompleted task
 
 **Active**
 
-- [ ]  Set up sign out function
+- [ ] Set up sign out function
+- [ ] Create a Sign-Up page that stores email and password. 
+- [ ] Finish the set up of page variable for each page that needs it. 
+- [ ] Create a forgot password page that sends an email notification to change the password. 
+- [ ] Create a Sign-in page that stores email and password.
 
 **Completed**
-- [x] Create Sign-Up page that accepts email and password 
-- [x] Create Sign-in page that accepts email and password 
-- [x] Firebase Authentication in Firebase 
-- [X] Google Firebase / Cloud Firestore 
-- [X] Firebase Authentication in AppGyver 
+
+- [x] 
+- [x] Firebase Authentication in Firebase. 
+- [X] Google Firebase / Cloud Firestore. 
+- [x] All required pages are set up.
 
 **Backlog**
   
-
+- [ ] Set up Data Variables.
+- [ ] Set up buttons logic with data.
 
 
 
