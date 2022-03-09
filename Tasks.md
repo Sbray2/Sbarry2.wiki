@@ -3,7 +3,7 @@
 * As a ThePieNewUser I want to create The Pie account with my email and password so that I can sign in and use the app
 
 |Tasks | Description| 
-|-|-|
+|-|---:|
 | Active    |   sign in to my account       |
 | Completed | * Create Sign in page that accepts email and password * Firebase Authentication in AppGyver * Firebase Authentication in Firebase * Google Firebase / Cloud Firestore |
 
