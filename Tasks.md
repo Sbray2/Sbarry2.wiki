@@ -22,15 +22,17 @@ Markup : - [ ] An uncompleted task
 
 **Completed**
 
-- [x] 
+- [x] Set up data variables in sign-up page.
+- [x] Set up data variables in sign-in page.
 - [x] Firebase Authentication in Firebase. 
 - [X] Google Firebase / Cloud Firestore. 
 - [x] All required pages are set up.
 
 **Backlog**
   
-- [ ] Set up Data Variables.
+- [ ] Set up Variables on all required pages.
 - [ ] Set up buttons logic with data.
+- [ ] Set up page parameters in Build Pizza Page.
 
 
 
