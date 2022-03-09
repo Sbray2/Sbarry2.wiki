@@ -2,7 +2,7 @@
 Markup : - [ ] An uncompleted task
           - [x] A completed task
 
-As a ThePieNewUser I want to create The Pie account with my email and password so that I can sign in and use the app
+**As a ThePieNewUser I want to create The Pie account with my email and password so that I can sign in and use the app**
 
 - [x] Create Sign-Up page that accepts email and password 
 - [x] Create Sign-in page that accepts email and password 
