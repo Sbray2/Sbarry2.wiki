@@ -4,7 +4,12 @@
 
 |Tasks | Description| 
 |-|-|
-| ThePieUser    |   sign in to my account       |
+| Active    |   sign in to my account       |
+| Completed | Create Sign in page that accepts email and password
+Firebase Authentication in AppGyver
+Firebase Authentication in Firebase
+Google Firebase / Cloud Firestore |
+
 
 
 
