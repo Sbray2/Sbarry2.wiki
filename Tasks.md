@@ -7,8 +7,8 @@ Markup : - [ ] An uncompleted task
 Active
 
 - [ ]  Set up sign out function
-Completed
 
+Completed
 - [x] Create Sign-Up page that accepts email and password 
 - [x] Create Sign-in page that accepts email and password 
 - [x] Firebase Authentication in Firebase 
