@@ -5,10 +5,7 @@
 |Tasks | Description| 
 |-|-|
 | Active    |   sign in to my account       |
-| Completed | Create Sign in page that accepts email and password
-Firebase Authentication in AppGyver
-Firebase Authentication in Firebase
-Google Firebase / Cloud Firestore |
+| Completed | * Create Sign in page that accepts email and password * Firebase Authentication in AppGyver * Firebase Authentication in Firebase * Google Firebase / Cloud Firestore |
 
 
 
