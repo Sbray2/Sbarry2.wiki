@@ -6,14 +6,14 @@ Markup : - [ ] An uncompleted task
 
 Active
 
-- [ ] Firebase Authentication in AppGyver 
-
+- [ ]  Set up sign out function
 Completed
 
 - [x] Create Sign-Up page that accepts email and password 
 - [x] Create Sign-in page that accepts email and password 
 - [x] Firebase Authentication in Firebase 
 - [X] Google Firebase / Cloud Firestore 
+- [X] Firebase Authentication in AppGyver 
 
 Backlog
 
