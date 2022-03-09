@@ -13,9 +13,9 @@ Markup : - [ ] An uncompleted task
 
 # ThePieUser
 
-** As a ThePieUser I want to sign in to my account so I can make an order**
+**As a ThePieUser I want to sign in to my account so I can make an order**
 
-- [x] 
+- [x] gg
 - [x] 
 - [x] 
 - [x] 
@@ -37,7 +37,7 @@ Markup : - [ ] An uncompleted task
 - [x] 
 - [x] 
 
-**As a ThePieUser I want to change my payment method so that I can be charged at the correct card     **
+**As a ThePieUser I want to change my payment method so that I can be charged at the correct card**
 
 - [x] 
 - [x] 
