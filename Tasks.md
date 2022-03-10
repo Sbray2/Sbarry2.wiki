@@ -22,8 +22,8 @@ Markup : - [ ] An uncompleted task
 
 **Completed**
 
-- [x] Set up data variables in sign-up page.
-- [x] Set up data variables in sign-in page.
+- [x] Set up data variables in sign-up, Sign-In, Forgot Password pages.
+- [x] Set up page variables in sign-in, Sign-In, Forgot Password pages.
 - [x] Firebase Authentication in Firebase. 
 - [X] Google Firebase / Cloud Firestore. 
 - [x] All required pages are set up.
@@ -33,6 +33,7 @@ Markup : - [ ] An uncompleted task
 - [ ] Set up Variables on all required pages.
 - [ ] Set up buttons logic with data.
 - [ ] Set up page parameters in Build Pizza Page.
+- [ ] Set up page parameters in Delivery Details & Payment Details page.
 
 
 
