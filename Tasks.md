@@ -13,10 +13,9 @@
 **Active**
 
 - [ ] Set up sign out function
-- [ ] Create a Sign-Up page that stores email and password. 
 - [ ] Finish the set up of page variable for each page that needs it. 
 - [ ] Create a forgot password page that sends an email notification to change the password. 
-- [ ] Create a Sign-in page that stores email and password.
+
 
 **Completed**
 
@@ -25,6 +24,8 @@
 - [x] Firebase Authentication in Firebase. 
 - [X] Google Firebase / Cloud Firestore. 
 - [x] All required pages are set up.
+- [X] Create a Sign-in page that stores email and password.
+- [X] Create a Sign-Up page that stores email and password. 
 
 **Backlog**
   
