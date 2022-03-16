@@ -1,6 +1,15 @@
 # PieNewUser
 
-* **As a PieNewUser I want to create The Pie account with my email and password so that I can sign in and use the app.**
+* As a PieNewUser I want to see the menu so that I can add the first item into my Cart.
+* As a PieNewUser I want to select a menu item so that I can add it to my cart.
+* As a PieNewUser I want to add the currently selected item to my cart so that I can get closer to completing my order.
+* As a PieNewUser I want to go to the checkout step so that I can begin finalizing my order.
+* As a PieNewUser I want to select my delivery address so that I can get the food to the right address.
+* As a PieNewUser I want to add a delivery address so that I can use it as a destination when checking out.
+* As a PieNewUser I want to select my payment option so that I can pay for my order.
+* As a PieNewUser I want to add a payment option so that I can use it as a payment source when checking out.
+* As a Guest I want to confirm my order so that I can wait for my food!
+* As a Guest I want to create a PieUser account by saving my account info	so that I will not have to enter payment options and addresses and have "preferences" in the app.
 
 # PieUser
 
