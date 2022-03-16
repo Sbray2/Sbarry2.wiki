@@ -34,7 +34,6 @@
 - [ ] Select Payment Method.
 - [ ] Change Payment Method.
 - [ ] Add currently selected item to Cart.
-- [ ] Create a forgot password page that sends an email notification to change the password. 
 - [ ] Create a Sign-Up page that stores email and password. 
 
 
@@ -57,6 +56,8 @@
 - [ ] Set up buttons logic with data.
 - [ ] Set up page parameters in Build Pizza Page.
 - [ ] Set up page parameters in Delivery Details & Payment Details page.
+- [ ] Create a forgot password page that sends an email notification to change the password. 
+
 
 
 
