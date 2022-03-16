@@ -33,7 +33,6 @@
 - [ ] Change Delivery Address.
 - [ ] Select Payment Method.
 - [ ] Change Payment Method.
-- [ ] Set up sign out function.
 - [ ] Add currently selected item to Cart.
 - [ ] Create a forgot password page that sends an email notification to change the password. 
 - [ ] Create a Sign-Up page that stores email and password. 
@@ -41,6 +40,7 @@
 
 **Completed**
 
+- [X] Set up sign out function.
 - [X] Fix Bug in order to load the app properly.
 - [x] Set up data variables in sign-up, Sign-In, Forgot Password pages.
 - [x] Set up page variables in sign-in, Sign-In, Forgot Password pages.
