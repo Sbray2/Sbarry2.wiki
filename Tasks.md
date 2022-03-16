@@ -41,6 +41,7 @@
 
 **Completed**
 
+- [X] Fix Bug in order to load the app properly.
 - [x] Set up data variables in sign-up, Sign-In, Forgot Password pages.
 - [x] Set up page variables in sign-in, Sign-In, Forgot Password pages.
 - [x] Firebase Authentication in Firebase. 
