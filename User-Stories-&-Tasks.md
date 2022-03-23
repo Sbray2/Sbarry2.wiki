@@ -8,7 +8,7 @@
 ## ThePieNewUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| ThePieNewUser|   create The Pie account with my email and password        |      sign in and use the app    |
+| ThePieNewUser| create The Pie account with my email and password | sign in and use the app |
 | As a PieNewUser| see the menu | add the first item into my Cart | 
 | As a PieNewUser| select a menu item |  add it to my cart | 
 | As a PieNewUser|  add the currently selected item to my cart | get closer to completing my order | 
