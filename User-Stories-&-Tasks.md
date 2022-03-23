@@ -26,15 +26,15 @@ As a Guest I want to create a PieUser account by saving my account info so that 
 ## PieUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-PieNewUser I want to create a customer account so that I can use the app easily more than once.
-PieUser I want to see the Menu so that I can add the first item into my Cart.
-PieUser I want to select a Menu item so that I can add it to my Cart.
-PieUser I want to add the currently selected item to my Cart to get closer to completing my order.
-PieUser I want to go to the checkout step so that I can begin finalizing my order.
-PieUser I want to select my Delivery Address so that I can get the food to the right address.
-PieUser I want to add a Delivery Address so that I can use it as a destination when checking out.
-| PieUser| I want to select my Payment Option so that I can pay for my order.
-| PieUser| I want to add a Payment Option use it as a payment source when checking out
-| PieUser| I want to confirm my order so that I can wait for my food!
+| PieNewUser| create a customer account | use the app easily more than once| 
+| PieUser| see the Menu | add the first item into my Cart| 
+| PieUser| select a Menu item | add it to my Cart| 
+| PieUser| add the currently selected item to my Cart | get closer to completing my order| 
+| PieUser| go to the checkout step |  begin finalizing my order| 
+| PieUser| select my Delivery Address |  get the food to the right address| 
+| PieUser| add a Delivery Address | use it as a destination when checking out| 
+| PieUser| select my Payment Option | pay for my order| 
+| PieUser| add a Payment Option | use it as a payment source when checking out|
+| PieUser| confirm my order |  wait for my food!| 
 
 
