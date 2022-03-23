@@ -6,6 +6,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| go to the checkout step |  begin finalizing my order| 
 ### Tasks
 **Active**
+- [ ] Create a Cart tab so user can access.
+- [ ]
+
 
 **Completed**
 
@@ -17,6 +20,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| select my Delivery Address |  get the food to the right address| 
 ### Tasks
 **Active**
+- [ ] Select Delivery Address
+
+
 
 **Completed**
 
@@ -27,6 +33,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
 ### Tasks
 **Active**
+- [ ] Change Delivery Address
 
 **Completed**
 
