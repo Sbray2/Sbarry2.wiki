@@ -24,9 +24,9 @@
 |As a | I want to | so that I can|
 |-|-|-|
 | <ul><li>[x] PieNewUser </li>| create a customer account | use the app easily more than once| 
-| <ul><li>[x] PieNewUser </li>| see the Menu | add the first item into my Cart| 
-| <ul><li>[x] PieNewUser </li>| select a Menu item | add it to my Cart| 
-| PieNewUser| add the currently selected item to my Cart | get closer to completing my order| 
+| <ul><li>[x] PieUser </li>| see the Menu | add the first item into my Cart| 
+| <ul><li>[x] PieUser </li>| select a Menu item | add it to my Cart| 
+| PieUser| add the currently selected item to my Cart | get closer to completing my order| 
 | PieUser| go to the checkout step |  begin finalizing my order| 
 | PieUser| select my Delivery Address |  get the food to the right address| 
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
@@ -41,6 +41,7 @@
 | Guest| create a PieUser account by saving my account info| don't have to enter payment options and addresses and have "preferences" in the app |
 
 ## Active
+- [ ] selected item to my Cart 
 - [ ] Create a Cart tab so user can access.
 - [ ] Select Delivery Address.
 - [ ] Change Delivery Address.
