@@ -40,9 +40,10 @@
 | Guest| confirm my order| wait for my food!| 
 | Guest| create a PieUser account by saving my account info| don't have to enter payment options and addresses and have "preferences" in the app |
 
-**Active**
+## Active
 - [ ] Create a Cart tab so user can access.
-**Completed**
+
+## Completed
 - [X] Set up sign out function.
 - [X] Fix Bug in order to load the app properly.
 - [x] Set up data variables in sign-up, Sign-In, Forgot Password pages.
@@ -59,7 +60,8 @@
 - [X] Change Payment Method.
 - [X] Add currently selected item to Cart.
 - [X] Create a Sign-Up page that stores email and password. 
-**Backlog**
+
+## Backlog
 - [ ] Set up Variables on all required pages.
 - [ ] Set up buttons logic with data.
 - [ ] Set up page parameters in Build Pizza Page.
