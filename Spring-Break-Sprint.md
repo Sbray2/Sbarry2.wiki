@@ -3,6 +3,16 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ## User stories
 |As a | I want to | so that I can|
 |-|-|-|
+| PieUser| add the currently selected item to my Cart | get closer to completing my order| 
+**Active**
+- [ ] Select different items to add to cart
+
+**Completed**
+
+**Backlog**
+
+|As a | I want to | so that I can|
+|-|-|-|
 | PieUser| go to the checkout step |  begin finalizing my order| 
 ### Tasks
 **Active**
