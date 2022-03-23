@@ -23,7 +23,7 @@
 ## PieUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| PieNewUser| create a customer account | use the app easily more than once| 
+| - [X] PieNewUser| create a customer account | use the app easily more than once| 
 | PieUser| see the Menu | add the first item into my Cart| 
 | PieUser| select a Menu item | add it to my Cart| 
 | PieUser| add the currently selected item to my Cart | get closer to completing my order| 
