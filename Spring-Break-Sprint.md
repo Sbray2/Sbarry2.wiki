@@ -7,10 +7,8 @@ That page should include a prioritized list of at least three not-yet-implemente
 
 |As a | I want to | so that I can|
 |-|-|-|
-
 | PieUser| select my Delivery Address |  get the food to the right address| 
 
 |As a | I want to | so that I can|
 |-|-|-|
-
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
