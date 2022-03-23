@@ -63,7 +63,6 @@
 
 ## Backlog
 
-- [ ] Set up data sets in Google Firestorm Database to store menu templates on home app page.
 - [ ] Set up data sets in Google Firestorm Database to store account information.
 - [ ] Set up Variables on all required pages.
 - [ ] Set up buttons logic with data.
