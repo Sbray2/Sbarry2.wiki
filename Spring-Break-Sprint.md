@@ -7,7 +7,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ### Tasks
 **Active**
 - [ ] Create a Cart tab so user can access
-- [ ] 
+- [ ] Select toppings
+- [ ] Select size
+- [ ] Select ingredients
 
 
 **Completed**
@@ -21,7 +23,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ### Tasks
 **Active**
 - [ ] Select Delivery Address
-- [ ] 
+
 
 
 
@@ -35,7 +37,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ### Tasks
 **Active**
 - [ ] Change Delivery Address
-- [ ] 
+
 
 **Completed**
 
