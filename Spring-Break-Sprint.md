@@ -6,7 +6,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| go to the checkout step |  begin finalizing my order| 
 ### Tasks
 **Active**
+
 **Completed**
+
 **Backlog**
 
 
@@ -15,7 +17,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| select my Delivery Address |  get the food to the right address| 
 ### Tasks
 **Active**
+
 **Completed**
+
 **Backlog**
 
 |As a | I want to | so that I can|
@@ -23,5 +27,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
 ### Tasks
 **Active**
+
 **Completed**
+
 **Backlog**
