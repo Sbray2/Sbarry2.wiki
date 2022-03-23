@@ -19,9 +19,6 @@
 | PieNewUser| add a payment option | use it as a payment source when checking out | 
 
 
-As a Guest I want to confirm my order so that I can wait for my food!
-As a Guest I want to create a PieUser account by saving my account info so that I will not have to enter payment options and addresses and have "preferences" in the app.
-
 
 ## PieUser Stories
 |As a | I want to | so that I can|
@@ -36,5 +33,11 @@ As a Guest I want to create a PieUser account by saving my account info so that 
 | PieUser| select my Payment Option | pay for my order| 
 | PieUser| add a Payment Option | use it as a payment source when checking out|
 | PieUser| confirm my order |  wait for my food!| 
+
+## Guest
+|As a | I want to | so that I can|
+|-|-|-|
+| Guest| confirm my order| wait for my food!| 
+| Guest| create a PieUser account by saving my account info| don't have to enter payment options and addresses and have "preferences" in the app |
 
 
