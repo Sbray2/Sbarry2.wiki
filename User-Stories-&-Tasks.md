@@ -26,7 +26,7 @@
 | <ul><li>[x] PieNewUser </li>| create a customer account | use the app easily more than once| 
 | <ul><li>[x] PieNewUser </li>| see the Menu | add the first item into my Cart| 
 | <ul><li>[x] PieNewUser </li>| select a Menu item | add it to my Cart| 
-| PieUser| add the currently selected item to my Cart | get closer to completing my order| 
+| <ul><li>[x] PieNewUser </li>| add the currently selected item to my Cart | get closer to completing my order| 
 | PieUser| go to the checkout step |  begin finalizing my order| 
 | PieUser| select my Delivery Address |  get the food to the right address| 
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
