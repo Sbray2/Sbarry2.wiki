@@ -4,6 +4,9 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 |As a | I want to | so that I can|
 |-|-|-|
 | PieUser| add the currently selected item to my Cart | get closer to completing my order| 
+
+### Tasks
+
 **Active**
 - [ ] Select different items to add to cart
 
