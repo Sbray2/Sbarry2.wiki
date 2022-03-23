@@ -42,6 +42,10 @@
 
 ## Active
 - [ ] Create a Cart tab so user can access.
+- [ ] Select Delivery Address.
+- [ ] Change Delivery Address.
+- [ ] Select Payment Method.
+- [ ] Change Payment Method.
 
 ## Completed
 - [X] Set up sign out function.
@@ -54,10 +58,6 @@
 - [X] Create a Sign-in page that stores email and password.
 - [X] Finish the set up of page variable for each page that needs it. 
 - [X] Create a Menu tab so user can see menu.
-- [X] Select Delivery Address.
-- [X] Change Delivery Address.
-- [X] Select Payment Method.
-- [X] Change Payment Method.
 - [X] Add currently selected item to Cart.
 - [X] Create a Sign-Up page that stores email and password. 
 
