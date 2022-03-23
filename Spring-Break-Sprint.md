@@ -6,8 +6,8 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| go to the checkout step |  begin finalizing my order| 
 ### Tasks
 **Active**
-- [ ] Create a Cart tab so user can access.
-- [ ]
+- [ ] Create a Cart tab so user can access
+- [ ] 
 
 
 **Completed**
@@ -21,6 +21,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ### Tasks
 **Active**
 - [ ] Select Delivery Address
+- [ ] 
 
 
 
@@ -34,6 +35,7 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 ### Tasks
 **Active**
 - [ ] Change Delivery Address
+- [ ] 
 
 **Completed**
 
