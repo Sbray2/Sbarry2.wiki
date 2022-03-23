@@ -1,6 +1,6 @@
 ## Our User Types for this app include:
-* ThePieNewUser
-* ThePieUser
+* PieNewUser
+* PieUser
 * Guest
 
 
