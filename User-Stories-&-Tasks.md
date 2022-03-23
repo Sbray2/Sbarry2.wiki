@@ -1,4 +1,4 @@
-# Our User Types for this app include:
+## Our User Types for this app include:
 * ThePieNewUser
 * ThePieUser
 * Guest
