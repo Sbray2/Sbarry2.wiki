@@ -49,9 +49,8 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| add a Delivery Address | use it as a destination when checking out| 
 ### Tasks
 **Active**
-- [ ] Change Delivery Address
-
 
 **Completed**
+- [X] Change Delivery Address
 
 **Backlog**
