@@ -21,12 +21,13 @@ A prioritized list of at least three not-yet-implemented or not-yet-complete Use
 | PieUser| go to the checkout step |  begin finalizing my order| 
 ### Tasks
 **Active**
+- [ ] Select toppings
+- [ ] Select size
+- [ ] Select ingredients
 
 **Completed**
 - [X] Create a Cart tab so user can access
-- [X] Select toppings
-- [X] Select size
-- [X] Select ingredients
+
 
 **Backlog**
 
